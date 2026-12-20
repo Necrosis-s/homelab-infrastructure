@@ -3,10 +3,9 @@
 Развернула и настроила автономный домашний сервер на базе Ubuntu Server на ноутбуке для практики системного администрирования, безопасного удаленного доступа и запуска личных сервисов в контейнерах. Вместо аренды облака использовала локальное железо с настройкой круглосуточной работы с закрытой крышкой (systemd-logind).
 
 ### Структура репозитория
-- `nextcloud/` — [docker-compose.yml](./nextcloud/docker-compose.yml) и `.env.example` для развертывания облака и PostgreSQL.
-- `wireguard/` — [docker-compose.yml](./wireguard/docker-compose.yml) и `.env.example` для VPN-сервера `wg-easy`.
-- `security/` — [ufw_rules.txt](./security/ufw_rules.txt) с правилами фаервола для интерфейса `tailscale0`.
-- `GUIDE.md` — [полное пошаговое руководство](./GUIDE.md) по настройке сервера с нуля.
+* `nextcloud/` — [docker-compose.yml](./nextcloud/docker-compose.yml) и `.env.example` для развертывания облака и PostgreSQL.
+* `wireguard/` — [docker-compose.yml](./wireguard/docker-compose.yml) и `.env.example` для VPN-сервера `wg-easy`.
+* `security/` — [ufw_rules.txt](./security/ufw_rules.txt) с правилами фаервола для интерфейса `tailscale0`.
 
 ### Используемые технологии и навыки
 * ОС и администрирование: Ubuntu Server, работа в CLI, управление правами доступа и пользователями, настройка systemd-служб и работы ноутбука с закрытой крышкой (`systemd-logind`).
@@ -37,6 +36,3 @@ Host homelab
 
 ### Что дальше развиваю в проекте
 Планирую добавить обратный прокси Nginx с HTTPS, настроить регулярные бэкапы и подключить базовый мониторинг, а также продолжать практику с SQL и диагностикой в Linux.
-
-### Документация
-Подробное пошаговое руководство по развертыванию сервера с нуля (от подготовки носителя и настройки BIOS до запуска контейнеров) доступно в файле [GUIDE.md](./GUIDE.md).
