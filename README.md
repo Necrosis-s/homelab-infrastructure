@@ -32,7 +32,10 @@ Host homelab
 *	Включила Fail2ban для автоматической блокировки IP-адресов при неудачных попытках авторизации.
 
 ### 3. Личное облако Nextcloud + PostgreSQL в Docker
-*	Собрала связку из контейнеров nextcloud и db (postgres:15-alpine) в [docker-compose.yml](./nextcloud/docker-compose.yml) с подключением по внутреннему имени сервиса db и сохранением данных в томах db_data и nextcloud_data.
+*   Собрала связку из контейнеров nextcloud и db (postgres:15-alpine) в [docker-compose.yml](./nextcloud/docker-compose.yml) с подключением по внутреннему имени сервиса db и сохранением данных в томах db_data и nextcloud_data.
+
+### 4. Мониторинг сети
+*   Написала Bash-скрипт мониторинга сетевой доступности [check_internet.sh](./scripts/check_internet.sh) для автоматического перезапуска NetworkManager при потере связи и логирования сбоев.
 
 ### Что дальше развиваю в проекте
 Планирую добавить обратный прокси Nginx с HTTPS, настроить регулярные бэкапы и подключить базовый мониторинг, а также продолжать практику с SQL и диагностикой в Linux.
